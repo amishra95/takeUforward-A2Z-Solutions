@@ -8,6 +8,7 @@ class Solution {
             queue.offer(num);
             if(queue.size() > k){
                 queue.poll();
+                
             }
         }
 
