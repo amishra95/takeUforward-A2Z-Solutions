@@ -21,8 +21,7 @@ class Solution {
 }
 return true;
 
-                
-    }
+        }
 
     private boolean dfs(int node, boolean[] visited, boolean[] pathVisited, List<List<Integer>> adj) {
 
