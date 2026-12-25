@@ -8,6 +8,7 @@ class Solution {
         for(int i = 0; i < V; i++){
             if(!visited[i]){
                 dfs(i, visited, pathVisited,safe, adj);
+                
                 }
             }
 
